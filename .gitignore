@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+storage/study_app.db
+storage/chroma_db/
+node_modules/
+dist/
+.DS_Store
