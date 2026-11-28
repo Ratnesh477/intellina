@@ -1,6 +1,7 @@
 import axios from "axios";
 
-const api = axios.create({ baseURL: "/api" });
+const rawBase = import.meta.env.VITE_API_URL || "/api";
+const api = axios.create({ baseURL: rawBase.replace(/\/+$/, "") });
 
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem("token");
